@@ -1,0 +1,59 @@
+.overview { padding-top: 99px; padding-bottom: 95px; }
+.overview-heading { display: grid; grid-template-columns: 1fr .58fr; gap: 62px; align-items: end; margin-bottom: 36px; }
+.overview-heading h2 { max-width: 680px; }
+.overview-heading > p { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
+.review-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.review-card { min-height: 230px; padding: 25px 27px; display: flex; flex-direction: column; align-items: flex-start; border: 1px solid #ebeef4; border-radius: 17px; background: white; box-shadow: 0 7px 18px rgba(28,36,77,.025); }
+.review-card:nth-child(1) { grid-column: 1 / -1; min-height: 190px; background: #f4f6ff; }
+.review-index { margin-bottom: 12px; color: var(--blue); font-size: 9px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+.review-card h3 { max-width: 540px; margin: 0 0 9px; font-size: 21px; line-height: 1.3; letter-spacing: -.04em; }
+.review-card p { max-width: 590px; margin: 0 0 15px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.review-message .review-index, .review-learning .review-index { color: var(--blue); }.review-special .review-index, .review-community .review-index { color: var(--green); }.review-pastoral .review-index { color: #be6214; }.review-counselling .review-index, .review-girls .review-index { color: #d74d68; }.review-boys .review-index { color: var(--blue); }
+.review-special { background: #f4faf7; }.review-pastoral { background: #fffaf0; }.review-counselling { background: #fff5f6; }.review-girls { background: #fff6f7; }.review-boys { background: #f4f6ff; }.review-community { background: #eff9f5; }
+.continue-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 3px; color: var(--blue); font-size: 11px; font-weight: 800; text-decoration: none; }
+.continue-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.detail-main { width: min(920px, calc(100% - 48px)); margin: 0 auto; padding: 58px 0 90px; }
+.breadcrumb { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 28px; color: #727b92; font-size: 10px; font-weight: 700; text-decoration: none; }
+.breadcrumb:hover { color: var(--blue); }.breadcrumb span { color: var(--blue); }
+.detail-hero { position: relative; padding: 42px 48px 39px; border-radius: 22px; background: #f4f6ff; overflow: hidden; }
+.detail-hero::after { content: ""; position: absolute; width: 200px; height: 200px; right: -52px; top: -70px; border: 25px solid rgba(45,85,231,.1); border-radius: 50%; }
+.detail-kicker { position: relative; z-index: 1; display: inline-flex; margin-bottom: 13px; padding: 6px 10px; border-radius: 999px; background: white; color: var(--blue); font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.detail-hero h1 { position: relative; z-index: 1; max-width: 720px; margin: 0 0 12px; font-size: clamp(37px, 5vw, 57px); }
+.detail-deck { position: relative; z-index: 1; max-width: 680px; margin: 0; color: #5f6983; font-size: 14px; }
+.detail-hero.tone-coral { background: #fff1f3; }.detail-hero.tone-coral .detail-kicker { color: #d74d68; }.detail-hero.tone-green { background: #eff9f5; }.detail-hero.tone-green .detail-kicker { color: #087c69; }.detail-hero.tone-orange { background: #fff5e9; }.detail-hero.tone-orange .detail-kicker { color: #be6214; }
+.detail-body { max-width: 710px; margin: 43px auto 0; color: #4e5872; font-size: 13px; line-height: 1.82; }
+.detail-body > p { margin: 0 0 17px; }
+.detail-body h2 { margin: 36px 0 15px; font-size: 26px; line-height: 1.25; letter-spacing: -.045em; }
+.detail-body h3 { margin: 25px 0 9px; font-size: 18px; line-height: 1.35; letter-spacing: -.03em; }
+.detail-body ul { margin: 9px 0 20px; padding-left: 21px; }.detail-body li { margin-bottom: 7px; padding-left: 3px; }
+.detail-body blockquote { margin: 24px 0; padding: 17px 20px; border-left: 3px solid var(--blue); border-radius: 0 12px 12px 0; background: #f4f6ff; color: var(--ink); font: 600 15px/1.7 var(--font-display); }
+.detail-body .detail-signoff { margin-top: 26px; color: var(--ink); font-weight: 700; }.detail-signoff span { display: block; color: var(--muted); font-size: 10px; font-weight: 600; }
+.detail-note { margin: 27px 0; padding: 17px 19px; border-radius: 13px; background: #f4faf7; color: #466b62; font-size: 11px; line-height: 1.7; }
+.detail-pagination { display: flex; justify-content: space-between; gap: 15px; max-width: 710px; margin: 48px auto 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.detail-pagination a { display: flex; flex-direction: column; gap: 3px; max-width: 48%; color: var(--blue); font-size: 11px; font-weight: 800; text-decoration: none; }.detail-pagination a:hover { text-decoration: underline; text-underline-offset: 3px; }.detail-pagination small { color: var(--muted); font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }.detail-pagination a:last-child { text-align: right; margin-left: auto; }
+
+@media (max-width: 900px) {
+  .overview-heading { gap: 35px; }
+}
+@media (max-width: 680px) {
+  .overview { padding-top: 72px; padding-bottom: 68px; }
+  .overview-heading { grid-template-columns: 1fr; gap: 14px; margin-bottom: 22px; }
+  .overview-heading h2 { font-size: clamp(34px, 10vw, 44px); }
+  .overview-heading > p { font-size: 12px; }
+  .review-grid { grid-template-columns: 1fr; gap: 10px; }
+  .review-card, .review-card:nth-child(1) { grid-column: auto; min-height: 0; padding: 21px; }
+  .review-card h3 { font-size: 19px; }
+  .review-card p { font-size: 11px; }
+  .continue-link { margin-top: 2px; }
+  .detail-main { width: calc(100% - 38px); padding-top: 31px; padding-bottom: 66px; }
+  .breadcrumb { margin-bottom: 19px; }
+  .detail-hero { padding: 28px 22px 26px; border-radius: 17px; }
+  .detail-hero::after { width: 130px; height: 130px; right: -55px; top: -52px; border-width: 17px; }
+  .detail-hero h1 { font-size: clamp(35px, 10vw, 45px); }
+  .detail-deck { font-size: 12px; }
+  .detail-body { margin-top: 28px; font-size: 12px; }
+  .detail-body h2 { margin-top: 28px; font-size: 23px; }
+  .detail-body h3 { font-size: 17px; }
+  .detail-pagination { margin-top: 34px; }
+}
